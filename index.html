@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Korte | Edição de Vídeos por Gabriel</title>
+    <link rel="icon" href="icone.png">
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #0d0d12;
+            color: #f4f4f6;
+            line-height: 1.6;
+        }
+        header {
+            background: linear-gradient(135deg, #1a1a2e, #16213e);
+            padding: 60px 20px;
+            text-align: center;
+            border-bottom: 3px solid #ff2e63;
+        }
+        .logo {
+            font-size: 3.5em;
+            font-weight: 900;
+            letter-spacing: 3px;
+            color: #ff2e63;
+            text-transform: uppercase;
+        }
+        .subtitulo {
+            font-size: 1.2em;
+            color: #b0b0c0;
+            margin-top: 10px;
+        }
+        .container {
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+        .secao {
+            background-color: #16161e;
+            padding: 30px;
+            border-radius: 12px;
+            margin-bottom: 25px;
+            border: 1px solid #262633;
+        }
+        h2 {
+            color: #ff2e63;
+            margin-bottom: 15px;
+            font-size: 1.6em;
+        }
+        .preco-destaque {
+            background-color: #1f1f2b;
+            border: 2px solid #08d9d6;
+            border-radius: 12px;
+            padding: 30px;
+            text-align: center;
+            margin: 20px 0;
+        }
+        .valor {
+            font-size: 3em;
+            font-weight: bold;
+            color: #08d9d6;
+            margin: 10px 0;
+        }
+        .lista-beneficios {
+            list-style: none;
+            margin: 20px 0;
+            text-align: left;
+            display: inline-block;
+        }
+        .lista-beneficios li {
+            margin-bottom: 10px;
+            font-size: 1.1em;
+        }
+        .botao {
+            display: inline-block;
+            background-color: #ff2e63;
+            color: white;
+            font-weight: bold;
+            padding: 16px 35px;
+            text-decoration: none;
+            border-radius: 8px;
+            font-size: 1.1em;
+            margin-top: 15px;
+            transition: 0.3s;
+            cursor: pointer;
+            border: none;
+        }
+        .botao:hover {
+            background-color: #d91e4e;
+            transform: scale(1.03);
+        }
+        .contato-box {
+            margin-top: 20px;
+            padding: 15px;
+            background-color: #16161e;
+            border-radius: 8px;
+            border: 1px dashed #08d9d6;
+            display: none;
+        }
+        .numero-destaque {
+            font-size: 1.3em;
+            font-weight: bold;
+            color: #08d9d6;
+            margin: 8px 0;
+        }
+        footer {
+            text-align: center;
+            padding: 30px;
+            color: #777788;
+            font-size: 0.9em;
+            border-top: 1px solid #262633;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">KORTE</div>
+        <p class="subtitulo">Edição de vídeos dinâmica e profissional por <strong>Gabriel</strong></p>
+    </header>
+
+    <div class="container">
+        
+        <div class="secao">
+            <h2>Sobre o Trabalho</h2>
+            <p>E aí! Eu sou o <strong>Gabriel</strong>, fundador da <strong>Korte</strong>. Transformo suas gravações em vídeos dinâmicos, com cortes rápidos, legendas chamativas e efeitos que prendem a atenção do público no YouTube, TikTok, Reels e Shorts.</p>
+        </div>
+
+        <div class="preco-destaque">
+            <h2>Pacote Edição Completa</h2>
+            <div class="valor">R$ 20,00</div>
+            <p>Preço único por vídeo editado</p>
+            
+            <ul class="lista-beneficios">
+                <li>• Edição personalizada do jeito que você escolher</li>
+                <li>• Legendas estilizadas e sincronizadas</li>
+                <li>• Efeitos sonoros e música de fundo</li>
+            </ul>
+            <br>
+            <button class="botao" onclick="mostrarContato()">Pedir Minha Edição</button>
+
+            <div id="caixaContato" class="contato-box">
+                <p>Chame no WhatsApp para enviar seu vídeo:</p>
+                <div class="numero-destaque">(21) 99152-0205</div>
+                <p style="font-size: 0.9em; color: #b0b0c0;">(Número copiado! É só colar no seu WhatsApp)</p>
+            </div>
+        </div>
+
+        <div class="secao">
+            <h2>Como Funciona?</h2>
+            <p>1. Você envia o vídeo e explica o estilo que deseja.<br>
+            2. Eu faço a edição completa na <strong>Korte</strong>.<br>
+            3. Você aprova o resultado e recebe o vídeo pronto para postar!</p>
+            <p style="margin-top: 15px; font-size: 0.9em; color: #b0b0c0;"><em>*Pagamentos e combinados são feitos com a supervisão do meu responsável.</em></p>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>© 2026 Korte Edições • Criado por Gabriel</p>
+    </footer>
+
+    <script>
+        function mostrarContato() {
+            document.getElementById("caixaContato").style.display = "block";
+            navigator.clipboard.writeText("21991520205");
+        }
+    </script>
+
+</body>
+</html>
